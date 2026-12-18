@@ -1,13 +1,14 @@
 {
-  "name": "defense-tech-design",
-  "version": "1.0.0",
-  "description": "Five measured web design styles (Institutional, Industrial, AI Minimal, Cinematic, Terminal) for the US defense/frontier-tech look, with tokens, imagery, mobile, SEO and AEO rules, free fonts only.",
+  "name": "dtd",
+  "version": "2.0.0",
+  "description": "Defense-tech design skills: build in five measured styles (Institutional, Industrial, AI Minimal, Cinematic, Terminal), review pages against them, and make sites readable by search and AI answer engines.",
   "keywords": [
+    "design",
     "design-system",
     "landing-page",
-    "typography",
     "seo",
-    "aeo"
+    "aeo",
+    "llms-txt"
   ],
   "author": {
     "name": "Samuel Ajibade",

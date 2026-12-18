@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
-<!-- ===== SEO (rules: references/mobile-seo-aeo.md §2) ===== -->
+<!-- ===== SEO (rules: the seo-aeo skill) ===== -->
 <title>Autonomous Sensing &amp; Decision Software | Meridian Systems</title>
 <meta name="description" content="Meridian builds autonomous sensing and decision software for public-sector and industrial operators, from orbit to the field. See the platform.">
 <link rel="canonical" href="https://example.com/">
@@ -49,7 +49,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Archivo:wght@400;500;700&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600&family=Geist+Mono&family=Barlow:wght@400;500&family=Roboto+Mono&display=swap" rel="stylesheet">
 <style>
 /* =========================================================================
-   Tokens per style (~/.claude/skills/defense-tech-design/references/*.md)
+   Tokens per style (see INSTITUTIONAL.md, INDUSTRIAL.md, AI-MINIMAL.md, CINEMATIC.md, TERMINAL.md)
    Display sizes use clamp(): mobile value at 375px → desktop value at 1440px
    ========================================================================= */
 [data-style="inst"]{
@@ -231,7 +231,8 @@ nav.solid .btn-ghost{color:var(--text-2);border-color:var(--line)}
 /* Terminal hero: not full-bleed. Left-aligned on black with a particle band */
 [data-style="term"] .hero{height:auto;min-height:0;padding:140px 0 0}
 [data-style="term"] .hero .ph.particles{position:relative;inset:auto;height:340px;margin-top:-40px}
-[data-style="term"] .hero .content{display:block;text-align:left;height:auto;max-width:1280px;margin:0 auto}
+[data-style="term"] .hero .content{display:block;place-items:start;text-align:left;height:auto;max-width:1280px;margin:0 auto}
+[data-style="term"] .hero .content > div{width:100%}
 [data-style="term"] .hero h1{margin:0;max-width:20ch}
 [data-style="term"] .hero .eyebrow{display:block;color:var(--text-2);font-size:14px;margin-bottom:10px}
 [data-style="term"] .answer{margin:24px 0 0 -6px;font-size:18px;opacity:1}
@@ -371,7 +372,7 @@ footer li a:hover{color:#fff}
 .switch button[aria-pressed="true"]{background:#fff;color:#000}
 
 /* =========================================================================
-   Mobile (≤ 800px) — rules from references/mobile-seo-aeo.md §1
+   Mobile (≤ 800px) — rules from MOBILE.md
    ========================================================================= */
 @media (max-width:800px){
   .wrap{padding:0 20px}
@@ -629,6 +630,12 @@ footer li a:hover{color:#fff}
 
 <script>
 const root = document.documentElement;
+// ?style=inst|ind|ai|cine|term opens the demo on that style
+const initial = new URLSearchParams(location.search).get('style');
+if (['inst','ind','ai','cine','term'].includes(initial)) {
+  root.dataset.style = initial;
+  document.querySelectorAll('.switch button').forEach(x => x.setAttribute('aria-pressed', x.dataset.s === initial));
+}
 document.querySelectorAll('.switch button').forEach(b => b.onclick = () => {
   root.dataset.style = b.dataset.s;
   document.querySelectorAll('.switch button').forEach(x => x.setAttribute('aria-pressed', x === b));
