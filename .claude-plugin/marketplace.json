@@ -1,0 +1,15 @@
+{
+  "name": "defense-tech-design",
+  "description": "Design skills for the US defense/frontier-tech web look.",
+  "owner": {
+    "name": "Samuel Ajibade"
+  },
+  "plugins": [
+    {
+      "name": "defense-tech-design",
+      "source": "./",
+      "description": "Five measured web design styles for the defense/frontier-tech look, with tokens, imagery, mobile, SEO and AEO rules.",
+      "version": "1.0.0"
+    }
+  ]
+}

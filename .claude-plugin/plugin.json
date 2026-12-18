@@ -1,0 +1,19 @@
+{
+  "name": "defense-tech-design",
+  "version": "1.0.0",
+  "description": "Five measured web design styles (Institutional, Industrial, AI Minimal, Cinematic, Terminal) for the US defense/frontier-tech look, with tokens, imagery, mobile, SEO and AEO rules, free fonts only.",
+  "keywords": [
+    "design-system",
+    "landing-page",
+    "typography",
+    "seo",
+    "aeo"
+  ],
+  "author": {
+    "name": "Samuel Ajibade",
+    "url": "https://github.com/AjibsBaba"
+  },
+  "homepage": "https://github.com/AjibsBaba/defense-tech-design-skill",
+  "repository": "https://github.com/AjibsBaba/defense-tech-design-skill",
+  "license": "MIT"
+}
