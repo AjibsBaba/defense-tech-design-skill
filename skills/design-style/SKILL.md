@@ -1,23 +1,31 @@
 ---
-name: defense-tech-design
+name: design-style
 description: Design system and rules for the clean, modern "US defense-tech / frontier-tech" web look, distilled from measurements of palantir.com, anduril.com, scale.com, spacex.com and x.ai. Use when designing or building a landing page, marketing site, or UI that should feel like Palantir, Anduril, Scale AI, SpaceX, xAI, or similar serious enterprise, defense, space, hardware or AI companies, or when the user asks for a "defense tech", "institutional", "industrial", "AI minimal", "cinematic" or "terminal" look. Gives five styles with exact tokens (type scale, color, radius, spacing, grid, buttons, motion) using free fonts only.
 ---
 
-# Defense-tech design system
+# Design Style
+
+## Initial Response
+
+If the user runs this skill on its own, with no request attached, reply only with:
+
+> I'm ready to build in one of five measured styles: Institutional, Industrial, AI Minimal, Cinematic or Terminal. My values come from measuring palantir.com, anduril.com, scale.com, spacex.com and x.ai.
+
+Otherwise, start on the request.
 
 Five measured styles share one set of principles. **Pick one style per project. Don't mix them.**
 
 | Style | Inspired by | Feel | Read |
 |---|---|---|---|
-| **Institutional** | Palantir | Trusted institution, editorial, square, white and gray | [references/institutional.md](references/institutional.md) |
-| **Industrial** | Anduril | Hardware maker, black and paper, uppercase, spec labels | [references/industrial.md](references/industrial.md) |
-| **AI Minimal** | Scale AI | Modern AI/SaaS, calm sentences, rounded gray cards | [references/ai-minimal.md](references/ai-minimal.md) |
-| **Cinematic** | SpaceX | Mission control: stacked full-screen film chapters, one headline and one white button each | [references/cinematic.md](references/cinematic.md) |
-| **Terminal** | xAI | Frontier-lab console: pure black, dense 14px type, 0 radius, hairline grids, particle fields | [references/terminal.md](references/terminal.md) |
+| **Institutional** | Palantir | Trusted institution, editorial, square, white and gray | [INSTITUTIONAL.md](INSTITUTIONAL.md) |
+| **Industrial** | Anduril | Hardware maker, black and paper, uppercase, spec labels | [INDUSTRIAL.md](INDUSTRIAL.md) |
+| **AI Minimal** | Scale AI | Modern AI/SaaS, calm sentences, rounded gray cards | [AI-MINIMAL.md](AI-MINIMAL.md) |
+| **Cinematic** | SpaceX | Mission control: stacked full-screen film chapters, one headline and one white button each | [CINEMATIC.md](CINEMATIC.md) |
+| **Terminal** | xAI | Frontier-lab console: pure black, dense 14px type, 0 radius, hairline grids, particle fields | [TERMINAL.md](TERMINAL.md) |
 
 **Choosing:** software for governments or enterprises → Institutional. Physical products, hardware or manufacturing → Industrial. AI products or SaaS for business buyers → AI Minimal. Spectacular, filmable work (launches, aviation, energy, events) → Cinematic. Models, APIs and developer platforms for builders → Terminal. If it's unclear, ask the user with one question showing the options.
 
-After choosing, **read that style's reference file** and use its tokens exactly.
+After choosing, **read that style's file** and use its tokens exactly.
 
 ---
 
@@ -48,7 +56,7 @@ After choosing, **read that style's reference file** and use its tokens exactly.
 16. **Hero:** full-bleed photo or video, plus one short sentence or word in very large light type. Use no stock illustrations or 3D blobs.
 17. **Cards:** an image (style ratio) plus a micro label plus a headline. No borders and shadows together.
 
-### Imagery (researched via ui-research, Dec 2026; per-style details in each reference)
+### Imagery (researched via ui-research, Dec 2026; per-style details in each style file)
 - **First, choose the visual by what the product is:**
   - **Physical product → the product is the image.** Use hero renders plus field photos (Industrial).
   - **Software → show the people and places it serves.** Use cinematic photo or video, with product names set as type (Institutional).
@@ -90,21 +98,20 @@ If the user owns a license for the original font, they can swap it in. Mention t
 Learn from the **system**, not the brand. Never copy logos, product names, photography, copy text, or a page layout one-to-one. Use placeholder imagery and the user's own content, so the result looks like *this genre* and not like a clone of one company.
 
 ## Workflow
-1. Choose the style (ask if unclear), then read its reference file.
+1. Choose the style (ask if unclear), then read its style file.
 2. Put the tokens into CSS custom properties (or a Tailwind theme) before writing any components.
 3. Build in the order: nav → hero → one content section → buttons and cards → footer.
 4. Check against the shared rules above: count fonts, weights, radii and accent uses.
-5. Check at 1440px and 375px. **Read [references/mobile-seo-aeo.md](references/mobile-seo-aeo.md) before building any real page.** In short:
+5. Check at 1440px and 375px. **Read [MOBILE.md](MOBILE.md) before building any real page.** For anything that will be published, also run the **`seo-aeo`** skill. In short:
    - **Mobile:** display type at about 50–64% using `clamp()`, 20px gutters, a menu button of at least 44px (or a bottom thumb bar for Institutional), a dedicated portrait hero video, grids collapsing by style, and no preloader.
    - **SEO:** render on the server so all text is in the first HTML response, one `<h1>`, a "Phrase | Brand" title, canonical and OG tags, and an Organization/WebSite/WebPage JSON-LD `@graph`.
    - **AEO:** a spec-compliant `/llms.txt`, an AI-crawler policy that matches the firewall, plain one-sentence answers next to every slogan, specs as real text, and FAQ blocks.
 
-   These three sites look great on phones, but Palantir and Anduril send only 4–9 words of HTML before JavaScript runs, and none of the three has an `<h1>`. Follow the reference file, not the sites, on this.
+   These three sites look great on phones, but Palantir and Anduril send only 4–9 words of HTML before JavaScript runs, and none of the three has an `<h1>`. Follow MOBILE.md and `seo-aeo`, not the sites, on this.
 
-## Assets (start from these, don't rebuild them)
-- `assets/style-demo.html`: one self-contained page showing all five styles with a switcher. It has every token as a CSS variable under `[data-style="inst|ind|ai|cine|term"]`, plus mobile layouts at ≤800px, a WCAG 2.2.2 pause control, an SEO head, a JSON-LD @graph, and an FAQ. Copy the block for the chosen style as the starting stylesheet. Replace the CSS placeholder images and the "Meridian" copy with the project's own.
-- `assets/llms.txt`: an llms.txt that follows the spec. Swap in the project's name, summary and links.
-- `assets/robots.txt`: robots.txt with a sitemap and a `Content-Signal` line. Confirm the `ai-train` value with the user, because it is a policy choice.
+## Demo (start from it, don't rebuild it)
+- [demo.html](demo.html): one self-contained page showing all five styles with a switcher. It has every token as a CSS variable under `[data-style="inst|ind|ai|cine|term"]`, plus mobile layouts at ≤800px, a WCAG 2.2.2 pause control, an SEO head, a JSON-LD @graph, and an FAQ. Copy the block for the chosen style as the starting stylesheet. Replace the CSS placeholder images and the "Meridian" copy with the project's own.
+- The `llms.txt` and `robots.txt` templates live in the `seo-aeo` skill.
 
 ## Working with other skills
 This skill covers the **look** (tokens and page-level patterns). It doesn't cover how every component **behaves**. Combine it with these:
@@ -113,10 +120,11 @@ This skill covers the **look** (tokens and page-level patterns). It doesn't cove
   - Run its workflow with this genre as the context. Include at least one of palantir.com, anduril.com or scale.com among its 4–6 references (whichever matches the chosen style), plus a product from outside the genre, an open-source implementation, and the WAI-ARIA pattern.
   - Its rule "memory tells you where to look, never what you saw" also applies here. Measure values with `getComputedStyle`. Never quote them from memory.
   - Take the **behavior** from its recommendation (states, keyboard, motion, copy). Then restyle with **this skill's tokens**. If the two conflict on looks, this skill wins. On behavior or accessibility, ui-research wins.
-  - When it finds a new repeated pattern worth keeping, add it to the matching `references/<style>.md` with its source and date.
+  - When it finds a new repeated pattern worth keeping, add it to the matching style file (for example `INDUSTRIAL.md`) with its source and date.
+- **`review-page`** (this set): audit the finished page against these rules and the chosen style. **`seo-aeo`** (this set): the publishing checklist.
 - **`emil-design-eng`, `better-typography`, `better-layout`**: a polish pass after building.
 - **`review-animations` / `animate`**: when adding the hero reveals or hover motion.
 - **`prototype`**: when choosing between two of the styles for a project. Build both and compare.
 
 ## Keeping the references fresh
-The values were measured in Dec 2026 and the sites will change. To update a style, re-measure the live site at a 1440px viewport. Use `getComputedStyle` histograms of font size, weight, line height, tracking, colors, radii, gaps and grid columns. Then update the reference file and its date.
+The values were measured in Dec 2026 and the sites will change. To update a style, re-measure the live site at a 1440px viewport. Use `getComputedStyle` histograms of font size, weight, line height, tracking, colors, radii, gaps and grid columns. Then update the style file and its date.

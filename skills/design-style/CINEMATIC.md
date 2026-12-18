@@ -61,4 +61,4 @@ No accent color. Mars red and fire orange come from the footage.
 ## ⚠️ Don't copy
 - **No pause control** on any of the 4+ autoplaying loops (a WCAG 2.2.2 failure).
 - **Empty `alt` on content images**, and **no `<h1>`** (every headline is an `<h2>`).
-- SEO plumbing: see the SpaceX rows in `mobile-seo-aeo.md` (client-side rendered with 1 word of HTML, no robots.txt, no sitemap).
+- SEO plumbing: see the SpaceX rows in the `seo-aeo` skill's RESEARCH.md (client-side rendered with 1 word of HTML, no robots.txt, no sitemap).

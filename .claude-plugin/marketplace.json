@@ -1,15 +1,16 @@
 {
-  "name": "defense-tech-design",
-  "description": "Design skills for the US defense/frontier-tech web look.",
+  "name": "ajibsbaba",
+  "description": "Samuel Ajibade's design skills.",
   "owner": {
-    "name": "Samuel Ajibade"
+    "name": "Samuel Ajibade",
+    "url": "https://github.com/AjibsBaba"
   },
   "plugins": [
     {
-      "name": "defense-tech-design",
+      "name": "dtd",
       "source": "./",
-      "description": "Five measured web design styles for the defense/frontier-tech look, with tokens, imagery, mobile, SEO and AEO rules.",
-      "version": "1.0.0"
+      "description": "Defense-tech design skills: build in five measured styles (Institutional, Industrial, AI Minimal, Cinematic, Terminal), review pages against them, and make sites readable by search and AI answer engines.",
+      "version": "2.0.0"
     }
   ]
 }
