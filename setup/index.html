@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Setup | Defense-Tech Design skills for Claude and other agents</title>
+<meta name="description" content="How to add the Defense-Tech Design skills to Claude, Claude Code, claude.ai and other AI agents: five measured design styles, a page reviewer and SEO/AEO rules.">
+<link rel="canonical" href="https://ajibsbaba.github.io/defense-tech-design-skill/setup/">
+<style>
+  :root{--ink:#000;--text-2:#575757;--line:#E5E5E5}
+  *{box-sizing:border-box}
+  body{margin:0;font:400 16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+  main{max-width:680px;margin:0 auto;padding:72px 20px 96px}
+  nav{max-width:680px;margin:0 auto;padding:24px 20px 0;font-size:14px}
+  nav a{color:var(--text-2);text-decoration:none;display:inline-block;padding:6px 0}
+  nav a:hover{color:var(--ink)}
+  h1{font-size:clamp(32px,2vw + 24px,44px);line-height:1.1;letter-spacing:-.02em;font-weight:400;margin:0 0 8px}
+  .meta{color:var(--text-2);font-size:14px;margin:0 0 40px}
+  h2{font-size:20px;line-height:1.3;font-weight:500;letter-spacing:-.01em;margin:40px 0 8px;padding-top:24px;border-top:1px solid var(--line)}
+  p,li{color:#1f1f1f} ul{padding-left:20px} li{margin:6px 0}
+  code{font:14px ui-monospace,SFMono-Regular,Menlo,monospace;background:#F2F2F2;padding:1px 5px;border-radius:4px}
+  a{color:inherit;text-underline-offset:2px}
+  footer{margin-top:56px;padding-top:24px;border-top:1px solid var(--line);font-size:14px;color:var(--text-2)}
+  pre{background:#F2F2F2;border-radius:8px;padding:14px 16px;overflow-x:auto;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+  pre code{background:none;padding:0}
+  ol{padding-left:22px} ol li{margin:8px 0}
+</style>
+</head>
+<body>
+<nav aria-label="Site"><a href="../">← Live demo</a> · <a href="../privacy/">Privacy</a> · <a href="https://github.com/AjibsBaba/defense-tech-design-skill">GitHub</a></nav>
+<main>
+<h1>Setup</h1>
+<p class="meta">Defense-Tech Design: four skills that build pages in five measured styles, review them, and make them readable by search and AI answer engines.</p>
+
+<h2>Claude (recommended)</h2>
+<p>Open the plugin directory in Claude, search for <strong>Defense-Tech Design</strong>, and add it. It works in chat, Cowork and Claude Code, and updates arrive on their own.</p>
+
+<h2>Claude Code, from GitHub</h2>
+<pre><code>/plugin marketplace add AjibsBaba/defense-tech-design-skill
+/plugin install dtd@ajibsbaba</code></pre>
+<p>Skills are namespaced: <code>/dtd:design-style</code>, <code>/dtd:review-page</code>, <code>/dtd:seo-aeo</code> and <code>/dtd:ask-dtd</code>. Claude also picks up <code>design-style</code> and <code>seo-aeo</code> on its own when your request matches.</p>
+
+<h2>Any agent that supports skills</h2>
+<p>For Claude Code, Cursor, Codex and others, using the open <a href="https://skills.sh">skills</a> tool:</p>
+<pre><code>npx skills@latest add AjibsBaba/defense-tech-design-skill</code></pre>
+<p>Or copy the folders inside <code>skills/</code> from the repository into your agent's skills folder, for example <code>~/.claude/skills/</code>.</p>
+
+<h2>claude.ai and the Claude desktop app, by upload</h2>
+<ol>
+<li>Download a skill's zip from the <a href="https://github.com/AjibsBaba/defense-tech-design-skill/releases/latest">latest release</a>.</li>
+<li>In Claude, go to <strong>Settings → Capabilities → Skills</strong> and upload it. Repeat for each skill you want.</li>
+</ol>
+
+<h2>What it runs</h2>
+<p>Nothing on its own. The skills are Markdown instructions only, with no scripts, hooks or servers, and they collect no data. See the <a href="../privacy/">privacy policy</a>.</p>
+</main>
+</body>
+</html>
