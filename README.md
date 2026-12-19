@@ -39,7 +39,7 @@ Every style uses free fonts only (Inter, Archivo, Manrope, Barlow, D-DIN, Geist 
 
 ## Reference
 
-- **design-style**: the main skill. It picks a style from what you're building, then builds with that style's exact type scale, colour, radius, spacing, grid, buttons, imagery and mobile rules. It starts from a live [demo page](skills/design-style/demo.html) with every token as a CSS variable.
+- **design-style**: the main skill. It picks a style from what you're building, then builds with that style's exact type scale, colour, radius, spacing, grid, buttons, imagery and mobile rules. See every style in the [live demo](https://ajibsbaba.github.io/defense-tech-design-skill/). Every token is included as a CSS variable.
 - **review-page**: audits a finished page against the rules at desktop and phone widths. It measures instead of eyeballing, and returns a verdict plus ranked fixes. It only runs when you call it.
 - **seo-aeo**: makes any site readable by Google and by ChatGPT, Claude and Perplexity. It covers server rendering, one H1, meta tags, a JSON-LD graph, robots.txt with Content-Signal, and a spec-compliant llms.txt. It works on any site, whatever the look.
 - **ask-dtd**: not sure where to start? Describe your situation and it points you to the right skill, or the right sequence of them.
@@ -48,7 +48,7 @@ These pair well with [Emil Kowalski's skills](https://github.com/emilkowalski/sk
 
 ## What it runs
 
-Nothing on its own. The plugin is Markdown instructions plus one static HTML demo page. It has no hooks, scripts, MCP servers, package installs, network calls or data collection. When you ask for an SEO check, `seo-aeo` and `review-page` tell Claude to fetch the page you named, using `curl` or a browser. Those requests go only to the site you're checking, and Claude's normal permission prompts apply.
+Nothing on its own. The plugin is Markdown instructions only. It has no hooks, scripts, MCP servers, package installs, network calls or data collection. When you ask for an SEO check, `seo-aeo` and `review-page` tell Claude to fetch the page you named, using its normal web tools or a browser. Those requests go only to the site you're checking, and Claude's normal permission prompts apply.
 
 ## Keeping it current
 

@@ -16,7 +16,7 @@ Otherwise, start on the request.
 Beautiful sites in this genre are often invisible to crawlers. In December 2026, Palantir and Anduril sent 4–9 words of HTML before JavaScript ran, SpaceX sent 1, and three of the five had no `<h1>`. xAI was the best built: server-rendered, one H1, a JSON-LD graph, and a `Content-Signal` line in robots.txt. The measurements are in [RESEARCH.md](RESEARCH.md). **Follow the rules below, not the sites.**
 
 ## SEO rules
-1. **Render the content into the HTML on the server** (SSR or static generation: Next.js App Router, Astro, Remix, Nuxt). Every headline, paragraph, link and image `alt` must be in the first HTML response. Animations and WebGL then add to that markup, never replace it. Test it by saving the raw HTML (`curl -s -o page.html URL`) and counting the words left after stripping the tags. That count should match the page's real word count.
+1. **Render the content into the HTML on the server** (SSR or static generation: Next.js App Router, Astro, Remix, Nuxt). Every headline, paragraph, link and image `alt` must be in the first HTML response. Animations and WebGL then add to that markup, never replace it. Test it by fetching the raw HTML without running JavaScript and counting the words left after stripping the tags. That count should match the page's real word count.
 2. **Exactly one `<h1>` per page.** The hero headline *is* the H1, then use H2 for each section and H3 for cards. If styling demands it, keep the visual size but use the correct tag.
 3. **Title:** `Primary phrase people search for | Brand`, 50–60 characters. Never "Home | Brand".
 4. **Meta description:** 140–160 characters, one sentence of who it's for plus what you do.
@@ -73,12 +73,12 @@ Beautiful sites in this genre are often invisible to crawlers. In December 2026,
 ## Workflow
 1. Read the page or project, and find out how it renders (SSR, static or client-only).
 2. Check what a crawler gets. Run these yourself; don't trust the framework's defaults:
-   - Save the raw HTML with `curl -s -o page.html URL`, strip the tags, and count the words. That's the real word count without JavaScript.
+   - Fetch the raw HTML the server sends, without running JavaScript. Strip the tags and count the words. That's the real word count without JavaScript.
    - Count `<h1>` tags, read `<title>` and the meta description length, and check canonical, `og:*` and `<html lang>`.
    - Parse every `application/ld+json` block. It must be valid JSON, and a `FAQPage` must match the visible FAQ.
-   - `curl -sI URL/llms.txt` must return a text content type and status 200, or a real 404. Never an HTML page with status 200.
+   - Request `/llms.txt` and read the status and content type. It must be a text type with status 200, or a real 404. Never an HTML page with status 200.
    - Read robots.txt and the sitemap.
-   - If a firewall blocks curl, check from a browser with `fetch('/')` and DOMParser, and note that real crawlers may be blocked too (rule 10).
+   - If a firewall blocks non-browser requests, check the HTML from a browser instead, and note that real crawlers may be blocked too (rule 10).
 3. Fix in this order: rendering → headings → title and meta → JSON-LD → robots.txt, sitemap and llms.txt → quotable copy.
 4. Report what you changed and what still needs the user: the `ai-train` choice, real `sameAs` profile links, and the OG image.
 
