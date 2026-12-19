@@ -50,6 +50,8 @@ These pair well with [Emil Kowalski's skills](https://github.com/emilkowalski/sk
 
 Nothing on its own. The plugin is Markdown instructions only. It has no hooks, scripts, MCP servers, package installs, network calls or data collection. When you ask for an SEO check, `seo-aeo` and `review-page` tell Claude to fetch the page you named, using its normal web tools or a browser. Those requests go only to the site you're checking, and Claude's normal permission prompts apply.
 
+See [PRIVACY.md](PRIVACY.md) for the full privacy policy: the plugin collects no data.
+
 ## Keeping it current
 
 The sites change. `design-style` → "Keeping the references fresh" explains how to re-measure them.
