@@ -1,5 +1,3 @@
-<img src="docs/ind.jpg" alt="The Industrial style: a black hero with a large uppercase headline over a hardware render" width="100%">
-
 # Defense-Tech Design Skills
 
 Agent skills for the clean "US defense-tech / frontier-tech" web look. Ask for a page and get one of five measured styles, a review against the rules, and a site that search engines and AI answer engines can actually read.
@@ -27,13 +25,15 @@ For claude.ai or the Claude desktop app, download a skill's zip from [Releases](
 
 ## The five styles
 
-| | Style | Learned from | Use it for |
-| --- | --- | --- | --- |
-| <img src="docs/inst.jpg" width="220" alt="Institutional style"> | **Institutional** | palantir.com | Government and enterprise software. Editorial, white, type-led |
-| <img src="docs/ind.jpg" width="220" alt="Industrial style"> | **Industrial** | anduril.com | Hardware and manufacturing. Black bento grids, uppercase, spec labels |
-| <img src="docs/ai.jpg" width="220" alt="AI Minimal style"> | **AI Minimal** | scale.com | AI and SaaS. Calm sentences, rounded grey cards |
-| <img src="docs/cine.jpg" width="220" alt="Cinematic style"> | **Cinematic** | spacex.com | Launches, aviation, energy, events. Full-screen film chapters |
-| <img src="docs/term.jpg" width="220" alt="Terminal style"> | **Terminal** | x.ai | Models, APIs, developer platforms. Black, dense, hairline grids |
+| Style | Learned from | Use it for |
+| --- | --- | --- |
+| **Institutional** | palantir.com | Government and enterprise software. Editorial, white, type-led |
+| **Industrial** | anduril.com | Hardware and manufacturing. Black bento grids, uppercase, spec labels |
+| **AI Minimal** | scale.com | AI and SaaS. Calm sentences, rounded grey cards |
+| **Cinematic** | spacex.com | Launches, aviation, energy, events. Full-screen film chapters |
+| **Terminal** | x.ai | Models, APIs, developer platforms. Black, dense, hairline grids |
+
+**See all five in the [live demo](https://ajibsbaba.github.io/defense-tech-design-skill/).** Use the switcher at the bottom of the page.
 
 Every style uses free fonts only (Inter, Archivo, Manrope, Barlow, D-DIN, Geist Mono and others). None of the reference companies' logos, imagery, copy or paid fonts are included.
 
