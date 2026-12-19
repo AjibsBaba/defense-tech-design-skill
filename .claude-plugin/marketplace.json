@@ -10,7 +10,7 @@
       "name": "dtd",
       "source": "./",
       "description": "Defense-tech design skills: build in five measured styles (Institutional, Industrial, AI Minimal, Cinematic, Terminal), review pages against them, and make sites readable by search and AI answer engines.",
-      "version": "2.0.0"
+      "version": "2.0.1"
     }
   ]
 }

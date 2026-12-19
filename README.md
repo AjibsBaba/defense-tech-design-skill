@@ -46,6 +46,10 @@ Every style uses free fonts only (Inter, Archivo, Manrope, Barlow, D-DIN, Geist 
 
 These pair well with [Emil Kowalski's skills](https://github.com/emilkowalski/skills): `ui-research` for components the styles don't cover, `prototype` to compare two styles, and `emil-design-eng` for the final polish.
 
+## What it runs
+
+Nothing on its own. The plugin is Markdown instructions plus one static HTML demo page. It has no hooks, scripts, MCP servers, package installs, network calls or data collection. When you ask for an SEO check, `seo-aeo` and `review-page` tell Claude to fetch the page you named, using `curl` or a browser. Those requests go only to the site you're checking, and Claude's normal permission prompts apply.
+
 ## Keeping it current
 
 The sites change. `design-style` → "Keeping the references fresh" explains how to re-measure them.
