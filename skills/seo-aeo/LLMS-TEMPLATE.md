@@ -1,3 +1,8 @@
+# llms.txt template
+
+Save this as `/llms.txt` at the site root (served as `text/plain` or `text/markdown`). Replace every value with the project's own. Spec: [llmstxt.org](https://llmstxt.org/).
+
+```markdown
 # Meridian Systems
 
 > Meridian builds autonomous sensing and decision software for public-sector and industrial operators. Its platform fuses satellite, drone and ground-sensor data into one operational picture, and runs on-premises, in accredited government clouds, and on disconnected edge hardware.
@@ -21,3 +26,4 @@ Founded 2019, headquartered in Austin, Texas. Products: Orbit OS, Fieldlink, Atl
 
 - [Privacy](https://example.com/privacy): Privacy policy
 - [Terms](https://example.com/terms): Terms of service
+```

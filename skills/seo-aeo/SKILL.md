@@ -16,7 +16,7 @@ Otherwise, start on the request.
 Beautiful sites in this genre are often invisible to crawlers. In December 2026, Palantir and Anduril sent 4–9 words of HTML before JavaScript ran, SpaceX sent 1, and three of the five had no `<h1>`. xAI was the best built: server-rendered, one H1, a JSON-LD graph, and a `Content-Signal` line in robots.txt. The measurements are in [RESEARCH.md](RESEARCH.md). **Follow the rules below, not the sites.**
 
 ## SEO rules
-1. **Render the content into the HTML on the server** (SSR or static generation: Next.js App Router, Astro, Remix, Nuxt). Every headline, paragraph, link and image `alt` must be in the first HTML response. Animations and WebGL then add to that markup, never replace it. Test it: `curl -s URL | sed 's/<[^>]*>//g' | wc -w` should show the page's real word count.
+1. **Render the content into the HTML on the server** (SSR or static generation: Next.js App Router, Astro, Remix, Nuxt). Every headline, paragraph, link and image `alt` must be in the first HTML response. Animations and WebGL then add to that markup, never replace it. Test it by saving the raw HTML (`curl -s -o page.html URL`) and counting the words left after stripping the tags. That count should match the page's real word count.
 2. **Exactly one `<h1>` per page.** The hero headline *is* the H1, then use H2 for each section and H3 for cards. If styling demands it, keep the visual size but use the correct tag.
 3. **Title:** `Primary phrase people search for | Brand`, 50–60 characters. Never "Home | Brand".
 4. **Meta description:** 140–160 characters, one sentence of who it's for plus what you do.
@@ -67,13 +67,13 @@ Beautiful sites in this genre are often invisible to crawlers. In December 2026,
 7. **Slogan headlines need a plain sibling.** "Fight unfair." means nothing to an answer engine, so pair it with an H2 or intro sentence saying what the product is.
 
 ## Templates
-- [llms.txt](llms.txt): follows llmstxt.org. Swap in the project's name, one-sentence summary and real links.
-- [robots.txt](robots.txt): sitemap plus a `Content-Signal` line. **Ask the user for the `ai-train` value.** It's a policy choice, not a technical one.
+- [LLMS-TEMPLATE.md](LLMS-TEMPLATE.md): an llms.txt that follows llmstxt.org. Swap in the project's name, one-sentence summary and real links.
+- [ROBOTS-TEMPLATE.md](ROBOTS-TEMPLATE.md): a robots.txt with a sitemap plus a `Content-Signal` line. **Ask the user for the `ai-train` value.** It's a policy choice, not a technical one.
 
 ## Workflow
 1. Read the page or project, and find out how it renders (SSR, static or client-only).
 2. Check what a crawler gets. Run these yourself; don't trust the framework's defaults:
-   - `curl -s URL | sed 's/<[^>]*>//g' | wc -w` shows the real word count without JavaScript.
+   - Save the raw HTML with `curl -s -o page.html URL`, strip the tags, and count the words. That's the real word count without JavaScript.
    - Count `<h1>` tags, read `<title>` and the meta description length, and check canonical, `og:*` and `<html lang>`.
    - Parse every `application/ld+json` block. It must be valid JSON, and a `FAQPage` must match the visible FAQ.
    - `curl -sI URL/llms.txt` must return a text content type and status 200, or a real 404. Never an HTML page with status 200.
