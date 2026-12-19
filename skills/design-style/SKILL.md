@@ -110,7 +110,8 @@ Learn from the **system**, not the brand. Never copy logos, product names, photo
    These three sites look great on phones, but Palantir and Anduril send only 4–9 words of HTML before JavaScript runs, and none of the three has an `<h1>`. Follow MOBILE.md and `seo-aeo`, not the sites, on this.
 
 ## Demo (start from it, don't rebuild it)
-- [demo.html](demo.html): one self-contained page showing all five styles with a switcher. It has every token as a CSS variable under `[data-style="inst|ind|ai|cine|term"]`, plus mobile layouts at ≤800px, a WCAG 2.2.2 pause control, an SEO head, a JSON-LD @graph, and an FAQ. Copy the block for the chosen style as the starting stylesheet. Replace the CSS placeholder images and the "Meridian" copy with the project's own.
+- [TOKENS.md](TOKENS.md): every style's tokens as CSS custom properties. Start the stylesheet from these.
+- **Live demo:** https://ajibsbaba.github.io/defense-tech-design-skill/ ([source](https://github.com/AjibsBaba/defense-tech-design-skill/blob/gh-pages/index.html)). One page shows all five styles with a switcher, plus mobile layouts at ≤800px, a WCAG 2.2.2 pause control, an SEO head, a JSON-LD @graph, and an FAQ. If you can fetch it, read its source for layout patterns. Replace the CSS placeholder images and the "Meridian" copy with the project's own.
 - The `llms.txt` and `robots.txt` templates live in the `seo-aeo` skill.
 
 ## Working with other skills

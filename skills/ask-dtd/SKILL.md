@@ -12,7 +12,7 @@ Before you describe or recommend a skill, read that skill's SKILL.md. The summar
 
 1. **Don't know which look fits?** Run **`/design-style`** and let it choose from the product type: government or enterprise software → Institutional, hardware → Industrial, AI or SaaS → AI Minimal, filmable work → Cinematic, models, APIs and developer platforms → Terminal. If two styles both fit, build both with **`/prototype`** (Emil Kowalski's set) and pick.
 2. **Need a component the style files don't cover** (mega-menu, data table, pricing table, search)? Run **`/ui-research`** (Emil Kowalski's set) first for the behaviour, then restyle it with `design-style`.
-3. **Build it** with **`/design-style`**. Start from its `demo.html`, which has every token as a CSS variable, then swap in the project's own imagery and copy.
+3. **Build it** with **`/design-style`**. Start from its `TOKENS.md`, which has every token as a CSS variable, look at the live demo for layout, then swap in the project's own imagery and copy.
 4. **Check it** with **`/review-page`**. It measures the page at desktop and phone widths against the rules and returns ranked fixes.
 5. **Publish it** with **`/seo-aeo`**: server rendering, one H1, meta, JSON-LD, robots.txt, llms.txt and quotable copy.
 6. **Polish it** with **`/emil-design-eng`**, `better-typography` or `review-animations` if they're installed.
