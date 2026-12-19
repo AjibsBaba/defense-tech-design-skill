@@ -15,7 +15,7 @@ Before you describe or recommend a skill, read that skill's SKILL.md. The summar
 3. **Build it** with **`/design-style`**. Start from its `TOKENS.md`, which has every token as a CSS variable, look at the live demo for layout, then swap in the project's own imagery and copy.
 4. **Check it** with **`/review-page`**. It measures the page at desktop and phone widths against the rules and returns ranked fixes.
 5. **Publish it** with **`/seo-aeo`**: server rendering, one H1, meta, JSON-LD, robots.txt, llms.txt and quotable copy.
-6. **Polish it** with **`/emil-design-eng`**, `better-typography` or `review-animations` if they're installed.
+6. **Polish it** with **`/emil-design-eng`**, `better-typography` or `review-animations` if you have them.
 
 ## Standalone
 - **An existing site has search or AI-visibility problems, whatever its look** → `/seo-aeo` on its own.

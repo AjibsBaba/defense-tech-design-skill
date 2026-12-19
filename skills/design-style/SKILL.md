@@ -81,7 +81,7 @@ After choosing, **read that style's file** and use its tokens exactly.
 ---
 
 ## Fonts and licensing (must follow)
-The original sites use **paid or custom** fonts: Alliance (Degarism), Helvetica Now (Monotype), Elios (ATK Studio), Aeonik Pro and Mono (CoType), and xAI's custom faces. **The exception is SpaceX's D-DIN, which is free (SIL OFL 1.1).** Cinematic uses it directly, self-hosted from datto.com/fonts/d-din or Font Squirrel. **Never download, self-host or link the paid or custom font files.** Use the free (OFL) substitutes from each reference, loaded from Google Fonts:
+The original sites use **paid or custom** fonts: Alliance (Degarism), Helvetica Now (Monotype), Elios (ATK Studio), Aeonik Pro and Mono (CoType), and xAI's custom faces. **The exception is SpaceX's D-DIN, which is free (SIL OFL 1.1).** Cinematic uses it directly, self-hosted from datto.com/fonts/d-din or Font Squirrel. **Never use, self-host or link the paid or custom font files.** Use the free (OFL) substitutes from each reference, loaded from Google Fonts:
 
 ```html
 <link rel="preconnect" href="https://fonts.googleapis.com">

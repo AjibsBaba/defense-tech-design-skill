@@ -6,22 +6,11 @@ Agents left alone reach for the same template every time: a purple gradient, bol
 
 They also fix what those sites get wrong. Most send almost no HTML before JavaScript runs, several have no `<h1>`, and few have a pause button on their background video.
 
-## Install
+## Get it
 
-```bash
-npx skills@latest add AjibsBaba/defense-tech-design-skill
-```
-
-Or, in Claude Code, install it as a plugin:
-
-```
-/plugin marketplace add AjibsBaba/defense-tech-design-skill
-/plugin install dtd@ajibsbaba
-```
+Add **Defense-Tech Design** from the plugin directory in Claude. For other agents and for claude.ai, see the [setup guide](https://ajibsbaba.github.io/defense-tech-design-skill/setup/).
 
 Plugin skills are namespaced, so you call them as `/dtd:design-style`, `/dtd:review-page` and so on. Claude still picks up `design-style` and `seo-aeo` on its own when your request matches.
-
-For claude.ai or the Claude desktop app, download a skill's zip from [Releases](https://github.com/AjibsBaba/defense-tech-design-skill/releases) and upload it under Settings → Capabilities → Skills.
 
 ## The five styles
 
@@ -48,7 +37,7 @@ These pair well with [Emil Kowalski's skills](https://github.com/emilkowalski/sk
 
 ## What it runs
 
-Nothing on its own. The plugin is Markdown instructions only. It has no hooks, scripts, MCP servers, package installs, network calls or data collection. When you ask for an SEO check, `seo-aeo` and `review-page` tell Claude to fetch the page you named, using its normal web tools or a browser. Those requests go only to the site you're checking, and Claude's normal permission prompts apply.
+Nothing on its own. The plugin is Markdown instructions only. It has no hooks, scripts, servers, network calls or data collection. When you ask for an SEO check, `seo-aeo` and `review-page` tell Claude to fetch the page you named, using its normal web tools or a browser. Those requests go only to the site you're checking, and Claude's normal permission prompts apply.
 
 See [PRIVACY.md](PRIVACY.md) for the full privacy policy: the plugin collects no data.
 
