@@ -29,7 +29,7 @@ Measured on palantir.com, anduril.com, scale.com, spacex.com and x.ai (which red
    - AI Minimal → stacked cards.
 7. **Tap targets of at least 24×24px** (the WCAG 2.5.8 minimum; aim for 44). All three sites fail this on small text links. Pad inline links with `padding-block` instead.
 8. **No preloaders.** Show the poster frame instantly, and let video and WebGL arrive afterwards.
-9. **WebGL on phones:** use a static render or poster below 768px, or when `navigator.connection.saveData` is on.
+9. **WebGL on phones:** use a static render or poster below 768px, or when the visitor has data saving turned on.
 10. Test at **375 and 390px**, in portrait, with the notch (`viewport-fit=cover` plus safe-area insets).
 
 ---

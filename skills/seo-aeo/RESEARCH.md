@@ -21,7 +21,7 @@ Measured from the raw HTML each server sends (what a crawler gets before any Jav
 ### SpaceX and xAI
 | | SpaceX | xAI (spacexsi.com) |
 |---|---|---|
-| Stack | Angular single-page app on Azure storage. **3KB shell, 1 word of HTML** | Next.js App Router, **rendered on the server: 304 words, 73 links** |
+| Stack | Angular single-page app on Azure storage. **a 3KB near-empty page, 1 word of HTML** | Next.js App Router, **rendered on the server: 304 words, 73 links** |
 | `<title>` | "SpaceX" (brand only) | "SpaceX Super Intelligence" |
 | Meta description | ✓ but 209 chars, plus an obsolete `keywords` tag | ✓ 113 chars, says what it builds |
 | Canonical / OG / Twitter | **No canonical**, `og:url` is `http://`, no twitter card | ✓ all three |
